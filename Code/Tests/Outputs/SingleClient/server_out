@@ -1,0 +1,7 @@
+join: client1
+request_users_list: client1
+msg: client1
+msg: client1
+msg: client1
+request_users_list: client1
+disconnected: client1

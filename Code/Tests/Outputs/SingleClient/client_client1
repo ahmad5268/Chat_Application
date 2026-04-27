@@ -1,0 +1,6 @@
+list: client1
+msg: client1: Hello
+msg: client1: Hello World!
+msg: client1: I AM HERE!
+list: client1
+quitting

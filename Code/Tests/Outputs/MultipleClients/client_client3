@@ -1,0 +1,5 @@
+msg: client2: Hello Client3!
+list: client1 client2 client3 client4 client5
+msg: client1: Welcome all!
+msg: client5: Final message
+quitting

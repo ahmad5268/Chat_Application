@@ -1,0 +1,13 @@
+services:
+  netcen-spring-2026:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: netcen-pa1-image
+    volumes:
+      - ./Code:/home/netcen_pa1
+    user: root
+    container_name: netcen_pa1
+    entrypoint: /bin/bash
+    stdin_open: true
+    tty: true

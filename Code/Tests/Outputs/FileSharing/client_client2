@@ -1,0 +1,5 @@
+file: client1: test_file1
+file: client5: test_file3
+list: client1 client2 client3 client4 client5
+file: client5: test_file5
+quitting
